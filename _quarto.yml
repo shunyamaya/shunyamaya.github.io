@@ -4,7 +4,7 @@ project:
   
 website:
   title: "Shun Yamaya"
-  favicon: figs/favicon.png
+  favicon: file/images/webicon.png
   navbar:
     left:
       - icon: github
