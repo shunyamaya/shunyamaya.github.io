@@ -30,9 +30,6 @@ I am a postdoctoral fellow at the Institute for the Study of Citizens and Politi
 <a href="https://scholar.google.com/citations?user=VnDCxNgAAAAJ&hl=en" target="_blank" rel="noopener noreferrer">
 <img src="/file/images/gs_icon.png" alt="Google Scholar" class="icon" style="width: 32px; height: auto;">
 </a>
-<a href="https://politicalscience.stanford.edu/people/shun-yamaya" target="_blank" rel="noopener noreferrer">
-<img src="/file/images/stanford_icon.png" alt="Stanford" class="icon" style="width: 32px; height: auto;">
-</a>
 </p>
 </div>
 
